@@ -119,6 +119,40 @@ This means you have to leave transparent pixels around your lock image if you do
 
 If you want to use multiple lock images (from which SeedQueue will choose at random for each instance), you can add more lock images named `lock-1.png`, `lock-2.png`, ...
 
+#### Lock weights
+
+You can set weights of lock images in metadata. For example:
+
+`lock.png.mcmeta`
+```json
+{
+    "seedqueue": {
+        "weight": 3
+    }
+}
+```
+
+`lock-1.png.mcmeta`
+```json
+{
+    "seedqueue": {
+        "weight": 1
+    }
+}
+```
+
+In this case lock.png and lock-1.png will have probabilities respectively 3/4 (3 out of 3 + 1) and 1/4.
+The default weight is 1, unless set otherwise in `lock.png.mcmeta`:
+
+`lock.png.mcmeta`
+```json
+{
+    "seedqueue": {
+        "defaultWeight": 2
+    }
+}
+```
+
 ### Animated Textures
 
 To animate a texture, you have to:
