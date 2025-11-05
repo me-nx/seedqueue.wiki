@@ -13,7 +13,7 @@ This will require some very basic knowledge of how JSON works, if you don't have
 A layout is seperated into Groups. A Group can be created in two different ways:
 
 Firstly as a grid:
-````
+````json
 {
   "rows": 2,
   "columns": 2,
@@ -28,7 +28,7 @@ Firstly as a grid:
 ````
 
 Secondly as a collection of positions:
-````
+````json
 {
   "positions": [
     {
@@ -161,7 +161,7 @@ To animate a texture, you have to:
 1. Put all the frames of your animation into one texture by stacking them on top of each-other.
 2. Create an .mcmeta file (texture file name + .mcmeta) in the same directory as your texture.
 3. Copy the following content and paste it into your .mcmeta file, you can open it through notepad:
-````
+````json
 {
   "animation": {
     "frames": [
@@ -171,7 +171,7 @@ To animate a texture, you have to:
 }
 ````
 4. Add your frames in the order you would like them to play in (frames are numbered from top to bottom of your texture file, starting at 1):
-````
+````json
 {
   "animation": {
     "frames": [
@@ -206,7 +206,7 @@ To add new sounds, you have to:
 
 1. Create a file called sounds.json in the `assets/seedqueue/` directory of your resource pack.
 2. Copy the following content and paste it into your file, you can open the `sounds.json` through notepad:
-````
+````json
 {
   "play_instance": {
     "sounds": [
@@ -235,7 +235,7 @@ To add new sounds, you have to:
 }
 ````
 3. Choose the sound you want to add, then add the file name for that sound (name + .ogg) in between the brackets after `"sound"` like so:
-````
+````json
   "start_benchmark": {
     "sounds": [
       "start_benchmark.ogg"
