@@ -21,6 +21,7 @@ Firstly as a grid:
   "y": 0,
   "width": 1.0,
   "height": 1.0,
+  "padding": 0,
   "instance_background": false,
   "cosmetic": false
 }
